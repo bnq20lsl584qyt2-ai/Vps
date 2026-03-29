@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إلى أجمل ميساء من فارس 💖</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap');
+    body {
+      background: radial-gradient(circle at 50% 20%, #ffeef4 40%, #fe91a5 100%);
+      font-family: 'Amiri', serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .container {
+      max-width: 600px;
+      margin: 80px auto 0 auto;
+      background: rgba(255,255,255,0.72);
+      border-radius: 32px;
+      box-shadow: 0 8px 32px rgba(255,0,85,0.1);
+      padding: 48px 28px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      color: #fe2e6e;
+      margin-bottom: 8px;
+      font-size: 2.7em;
+      letter-spacing: 1px;
+      text-shadow: 0 0 12px #fff8;
+    }
+    h2 {
+      color: #ff6f91;
+      margin-top: 0;
+      margin-bottom: 18px;
+      font-size: 1.45em;
+      letter-spacing: 1px;
+    }
+    .love-note {
+      font-size: 1.4em;
+      color: #c41444;
+      line-height: 2.2;
+      margin: 36px 0;
+      background: #fff6fa;
+      padding: 18px 28px;
+      border-radius: 18px;
+      box-shadow: 0 4px 16px #fd668d22;
+      display: inline-block;
+      text-align: center;
+    }
+    .emoji-row {
+      font-size: 2.5em;
+      margin: 18px 0 30px 0;
+    }
+    .signature {
+      margin-top: 44px;
+      font-size: 1.25em;
+      color: #b02e54;
+    }
+    /* Falling hearts styling */
+    .heart {
+      position: fixed;
+      top: -60px;
+      color: #fe91a5;
+      font-size: 2.1em;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0.85;
+      filter: drop-shadow(0 2px 8px #fd668dad);
+      animation: fall linear;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(120vh) rotate(420deg);
+        opacity: 0.48;
+      }
+    }
+    .footer {
+      margin-top: 60px;
+      text-align: center;
+      color: #ff85b3;
+      font-size: 1em;
+      letter-spacing: 2px;
+      opacity: 0.80;
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="emoji-row">
+      😍💖🌷❤️‍🔥💍💕✨
+    </div>
+    <h1>ميساء ❤️ فارس</h1>
+    <h2>إلى أغلى من سكن قلبي، ميساء الغالية</h2>
+    <div class="love-note">
+      <p>
+        أحبكِ يا ميساء… أنتِ الحلم الجميل الذي تحقق في حياتي،
+        <br>
+        أنتِ الحنان والرقة، النور الذي يُضيء الأيام والروح التي تهديني السلام. <br>
+        <span style="color:#fe2e6e;font-size:1.1em;">كل لحظة بجانبكِ هي فرح وسعادة لا توصف،</span>
+        <br>
+        أحبكِ فوق كل وصف، وسأبقى أحبكِ إلى الأبد…<br>
+        <span style="font-size:1.1em;">♥ فارس ♥</span>
+      </p>
+    </div>
+    <div class="emoji-row">
+      💑🌹💓💞🕊️🎶💌
+    </div>
+    <div class="signature">
+      "حبي لكِ لا ينتهي، يا نبض القلب وسر السعادة" <br>
+      فارس <span style="font-size:1.2em;">🦋</span> ميساء
+    </div>
+  </div>
+  <div class="footer">
+     &#10084;&#65039; موقع صنع بحب لـ ميساء من فارس &#10084;&#65039; <br>
+      <span style="font-size:1.25em;">2026</span>
+  </div>
+  <script>
+    // Falling hearts effect
+    const hearts = ["❤️","💖","💕","💗","💘","💞","💓","🩷"];
+    function createHeart() {
+      const heart = document.createElement("span");
+      heart.classList.add("heart");
+      heart.innerText = hearts[Math.floor(Math.random()*hearts.length)];
+      heart.style.left = Math.random() * 98 + "vw";
+      heart.style.fontSize = (1.6 + Math.random()*1.8) + "em";
+      heart.style.animationDuration = (4 + Math.random()*5) + "s";
+      document.body.appendChild(heart);
+      heart.addEventListener('animationend', () => heart.remove());
+    }
+    setInterval(createHeart, 520);
+  </script>
+</body>
+</html>
